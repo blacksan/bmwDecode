@@ -4,7 +4,7 @@
     <Nullable>enable</Nullable>
     <ImplicitUsings>enable</ImplicitUsings>
     <Version>0.1.0</Version>
-    <Authors>Brian Kariuki Wamaitha</Authors>
+    <Authors>bmwDecode contributors</Authors>
     <Product>bmwDecode</Product>
     <Copyright>bmwDecode contributors. GPL-3.0-or-later.</Copyright>
     <Deterministic>true</Deterministic>
